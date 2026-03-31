@@ -1,4 +1,4 @@
-# GAN on MNIST (Option B)
+# GAN on MNIST
 
 This project implements a basic **Generative Adversarial Network (GAN)** using **PyTorch** to generate handwritten digit-like images from the MNIST dataset.
 
@@ -43,3 +43,10 @@ Optional arguments:
 
 - If you get import errors (e.g., `torchvision` not found), install dependencies from `requirements.txt`.
 - First run may take time while dataset files are checked/downloaded.
+
+## Team Memebers
+- Bhanu Prakash KC
+- Bistrit Pandey
+- Bibisha Adhikari
+- Rajjupriya Singh
+  
